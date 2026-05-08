@@ -2,7 +2,7 @@
 
 An iambic CW keyer built on the Raspberry Pi Pico and fabricated on a breadboard.
 
-![image](./assets/keyer_in_the_rye_v1.jpg)
+![image](./assets/keyer_in_the_rye_v2.jpg)
 <sub>Design during initial testing. Paddles 3.5mm port, and possibly a speaker soon to come!</sub>
 
 - Iambic paddle input

@@ -5,7 +5,7 @@
 
 #define FIRMWARE_VERSION "0.1.1"
 
-#define WPM             20
+#define WPM             10
 #define TONE_HZ         550
 #define PTT_HANG_MS     2000
 
