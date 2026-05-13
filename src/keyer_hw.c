@@ -36,29 +36,11 @@ static uint16_t keyer_hw_tone_duty(void) {
 }
 
 static uint16_t keyer_hw_raised_cosine_level(uint16_t max_duty, uint step, uint steps) {
-    /*
-     * Integer approximation of a raised-cosine-ish ramp.
-     *
-     * This is not the DL1YCF optimized ramp from the article.
-     * It is a practical soft ramp for sidetone click reduction.
-     *
-     * Shape:
-     *   starts slowly
-     *   rises faster in the middle
-     *   flattens near max
-     */
     if (step >= steps) {
         return max_duty;
     }
 
     uint32_t x = (step * 1000u) / steps;
-
-    /*
-     * Smoothstep curve:
-     * y = 3x^2 - 2x^3
-     *
-     * x and y are scaled 0..1000.
-     */
     uint32_t y = (3u * x * x) / 1000u;
     y -= (2u * x * x * x) / 1000000u;
 
